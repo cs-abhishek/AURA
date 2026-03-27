@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact AURA | Book, Call, WhatsApp, Visit</title>
+    <meta
+      name="description"
+      content="Contact AURA for appointments by call, WhatsApp, or form. Find address, opening hours, and Google Maps location details."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script type="module" src="assets/js/main.js" defer></script>
+    <script type="module">
+      import { SITE } from "./assets/js/site-data.js";
+
+      const infoRoot = document.querySelector("[data-contact-info]");
+      const mapRoot = document.querySelector("[data-map-container]");
+      const callButton = document.querySelector("[data-call-now]");
+
+      if (infoRoot) {
+        infoRoot.innerHTML = `
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> <a href="${SITE.phoneHref}">${SITE.phoneDisplay}</a></li>
+            <li><strong>WhatsApp:</strong> <a href="${SITE.whatsappHref}" target="_blank" rel="noopener noreferrer">${SITE.whatsappDisplay}</a></li>
+            <li><strong>Email:</strong> <a href="mailto:${SITE.email}">${SITE.email}</a></li>
+            <li><strong>Address:</strong> ${SITE.addressLine1}, ${SITE.addressLine2}</li>
+            <li><strong>Google Maps:</strong> <a href="${SITE.mapsUrl}" target="_blank" rel="noopener noreferrer">Open map listing</a></li>
+          </ul>
+        `;
+      }
+
+      if (mapRoot) {
+        if (SITE.mapsEmbedUrl) {
+          mapRoot.innerHTML = `<iframe title="AURA location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${SITE.mapsEmbedUrl}" style="width:100%; min-height:300px; border:0; border-radius: 12px"></iframe>`;
+        } else {
+          mapRoot.innerHTML = `<p class="muted">Interactive map embed can be enabled by adding mapsEmbedUrl in site data. Listing link currently points to: ${SITE.mapsUrl}</p>`;
+        }
+      }
+
+      if (callButton) {
+        callButton.href = SITE.phoneHref;
+      }
+    </script>
+  </head>
+  <body>
+    <div data-header></div>
+
+    <main>
+      <section class="page-hero reveal">
+        <div class="container narrow">
+          <p class="eyebrow">Contact & Location</p>
+          <h1>Reach AURA instantly by call, chat, or visit.</h1>
+          <p class="lead">Fast appointment support via WhatsApp and phone, plus a direct contact form for inquiries.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <article class="card reveal">
+            <h2>Contact Details</h2>
+            <div data-contact-info></div>
+          </article>
+
+          <article class="card reveal">
+            <h2>Opening Hours</h2>
+            <ul class="contact-list">
+              <li>Monday - Saturday: 10:00 AM - 8:00 PM</li>
+              <li>Sunday: 11:00 AM - 6:00 PM</li>
+              <li class="muted">Displayed schedule uses current placeholder business hours and can be edited from centralized site data.</li>
+            </ul>
+            <div class="button-group" style="margin-top: 1rem">
+              <a class="btn btn-gold" href="booking.html">Book Appointment</a>
+              <a class="btn btn-outline" href="tel:+0000000000" data-call-now>Call Now</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card reveal">
+          <h2>Map</h2>
+          <div data-map-container></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card reveal">
+          <h2>Send an Inquiry</h2>
+          <form novalidate data-contact-form>
+            <div class="form-grid">
+              <div>
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+                <p class="error" data-error-for="name"></p>
+              </div>
+              <div>
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+                <p class="error" data-error-for="email"></p>
+              </div>
+              <div>
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+                <p class="error" data-error-for="phone"></p>
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <p class="error" data-error-for="message"></p>
+              </div>
+              <div class="button-group">
+                <button class="btn btn-gold" type="submit">Submit</button>
+                <a class="btn btn-outline" href="booking.html">Quick Booking</a>
+              </div>
+              <p class="form-status" data-form-status aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer></div>
+  </body>
+</html>

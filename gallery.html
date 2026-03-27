@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gallery | AURA Unisex Beauty Lounge</title>
+    <meta
+      name="description"
+      content="Explore AURA gallery: premium salon interiors, grooming setups, skin care zones, and aesthetic service snapshots."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script type="module" src="assets/js/main.js" defer></script>
+    <script type="module" src="assets/js/pages/gallery.js" defer></script>
+  </head>
+  <body>
+    <div data-header></div>
+
+    <main>
+      <section class="page-hero reveal">
+        <div class="container narrow">
+          <p class="eyebrow">Visual Portfolio</p>
+          <h1>Inside the ambience, craft, and finishing standards of AURA.</h1>
+          <p class="lead">A polished placeholder gallery that can be replaced image-by-image with your latest in-house transformations.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="gallery-grid" data-gallery-grid></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-label="Image preview">
+      <button type="button" data-lightbox-close aria-label="Close image">×</button>
+      <img src="" alt="" data-lightbox-image />
+      <p style="color: #fff" data-lightbox-caption></p>
+    </div>
+
+    <div data-footer></div>
+  </body>
+</html>
