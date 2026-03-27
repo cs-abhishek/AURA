@@ -1,17 +1,17 @@
 export const SITE = {
   brand: "AURA",
-  businessType: "Unisex Beauty Lounge, Bettiah",
+  businessType: "The Beauty Lounge, Bettiah",
   tagline: "Where precision styling meets mindful self-care.",
   description:
     "AURA is a premium unisex beauty lounge designed for confident, modern grooming and wellness.",
-  phoneDisplay: "+91 90XXX XXXXX (placeholder)",
-  phoneHref: "tel:+0000000000",
+  phoneDisplay: "+91 80100 58881",
+  phoneHref: "tel:+918010058881",
   whatsappDisplay: "Book on WhatsApp",
-  whatsappHref: "https://wa.me/0000000000",
-  email: "hello@auralounge.in (placeholder)",
-  addressLine1: "Main Road, Bettiah (placeholder)",
-  addressLine2: "West Champaran, Bihar 845438 (placeholder)",
-  mapsUrl: "https://maps.google.com/?q=AURA+Bettiah",
+  whatsappHref: "https://wa.me/8010058881",
+  email: "booking@auratbl.in",
+  addressLine1: "Supriya Cinema Road, Near Asthivinayak Hosptal, Bettiah",
+  addressLine2: "West Champaran, Bihar 845438",
+  mapsUrl: "https://maps.app.goo.gl/Hgwnxkkzu5yeDi4F7",
   mapsEmbedUrl: "",
   hours: [
     { day: "Monday", time: "10:00 AM - 8:00 PM" },
@@ -23,7 +23,7 @@ export const SITE = {
     { day: "Sunday", time: "11:00 AM - 6:00 PM" }
   ],
   social: {
-    instagram: "https://instagram.com/",
+    instagram: "https://www.instagram.com/aura_thebeautylounge_//",
     facebook: "https://facebook.com/"
   },
   trustHighlights: [
@@ -42,10 +42,10 @@ export const SERVICE_CATEGORIES = [
     image:
       "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
     items: [
-      { name: "Precision Haircut", duration: "45 min", price: "From Rs. XXX" },
-      { name: "Hair Spa Ritual", duration: "60 min", price: "From Rs. XXX" },
-      { name: "Global Color", duration: "120 min", price: "From Rs. XXX" },
-      { name: "Blow Dry & Finish", duration: "35 min", price: "From Rs. XXX" }
+      { name: "Precision Haircut", duration: "45 min", price: "From Rs. 299" },
+      { name: "Hair Spa Ritual", duration: "60 min", price: "From Rs. 499" },
+      { name: "Global Color", duration: "120 min", price: "From Rs. 1199" },
+      { name: "Blow Dry & Finish", duration: "35 min", price: "From Rs. 1299" }
     ]
   },
   {
@@ -55,9 +55,9 @@ export const SERVICE_CATEGORIES = [
     image:
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80",
     items: [
-      { name: "Detan Therapy", duration: "40 min", price: "From Rs. XXX" },
-      { name: "Hydra Boost Facial", duration: "60 min", price: "From Rs. XXX" },
-      { name: "Brightening Cleanup", duration: "45 min", price: "From Rs. XXX" }
+      { name: "Detan Therapy", duration: "40 min", price: "From Rs. 799" },
+      { name: "Hydra Boost Facial", duration: "60 min", price: "From Rs. 899" },
+      { name: "Brightening Cleanup", duration: "45 min", price: "From Rs. 899" }
     ]
   },
   {
@@ -67,8 +67,8 @@ export const SERVICE_CATEGORIES = [
     image:
       "https://images.unsplash.com/photo-1523263685509-57c1d050d19b?auto=format&fit=crop&w=1200&q=80",
     items: [
-      { name: "Bridal Trial Look", duration: "90 min", price: "From Rs. XXX" },
-      { name: "Groom Signature Styling", duration: "60 min", price: "From Rs. XXX" },
+      { name: "Bridal Trial Look", duration: "90 min", price: "From Rs. 899" },
+      { name: "Groom Signature Styling", duration: "60 min", price: "From Rs. 999" },
       { name: "Family Event Styling", duration: "Variable", price: "Custom quote" }
     ]
   },
@@ -79,9 +79,9 @@ export const SERVICE_CATEGORIES = [
     image:
       "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1200&q=80",
     items: [
-      { name: "Beard Sculpt", duration: "30 min", price: "From Rs. XXX" },
-      { name: "Classic Shave", duration: "30 min", price: "From Rs. XXX" },
-      { name: "Express Grooming Combo", duration: "50 min", price: "From Rs. XXX" }
+      { name: "Beard Sculpt", duration: "30 min", price: "From Rs. 899" },
+      { name: "Classic Shave", duration: "30 min", price: "From Rs. 799" },
+      { name: "Express Grooming Combo", duration: "50 min", price: "From Rs. 1199" }
     ]
   },
   {
@@ -91,9 +91,9 @@ export const SERVICE_CATEGORIES = [
     image:
       "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80",
     items: [
-      { name: "Head, Neck & Shoulder Therapy", duration: "35 min", price: "From Rs. XXX" },
-      { name: "Deep Relax Body Spa", duration: "75 min", price: "From Rs. XXX" },
-      { name: "Aromatherapy Session", duration: "50 min", price: "From Rs. XXX" }
+      { name: "Head, Neck & Shoulder Therapy", duration: "35 min", price: "From Rs. 699" },
+      { name: "Deep Relax Body Spa", duration: "75 min", price: "From Rs. 799" },
+      { name: "Aromatherapy Session", duration: "50 min", price: "From Rs. 799" }
     ]
   },
   {
@@ -103,9 +103,9 @@ export const SERVICE_CATEGORIES = [
     image:
       "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1200&q=80",
     items: [
-      { name: "Classic Manicure", duration: "35 min", price: "From Rs. XXX" },
-      { name: "Classic Pedicure", duration: "45 min", price: "From Rs. XXX" },
-      { name: "Spa Mani-Pedi", duration: "75 min", price: "From Rs. XXX" }
+      { name: "Classic Manicure", duration: "35 min", price: "From Rs. 1199" },
+      { name: "Classic Pedicure", duration: "45 min", price: "From Rs. 1299" },
+      { name: "Spa Mani-Pedi", duration: "75 min", price: "From Rs. 1299" }
     ]
   }
 ];
@@ -114,17 +114,17 @@ export const FEATURED_SERVICES = [
   {
     name: "Signature Hair Styling",
     description: "Face-framing cuts and polished styling adapted to your lifestyle.",
-    price: "From Rs. XXX"
+    price: "From Rs. 999"
   },
   {
     name: "Glass-Skin Facial",
     description: "A multi-step hydration and glow facial for all genders.",
-    price: "From Rs. XXX"
+    price: "From Rs. 599"
   },
   {
     name: "Premium Beard Design",
     description: "Precision shaping and finishing for a sharp, balanced profile.",
-    price: "From Rs. XXX"
+    price: "From Rs. 799"
   }
 ];
 
